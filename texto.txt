@@ -1,0 +1,64 @@
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { Phone, Mail, MapPin, Clock } from "lucide-react";
+
+export const Contact = () => {
+  return (
+    <section className="py-20 bg-background">
+      <div className="container mx-auto px-4">
+        <div className="text-center mb-12">
+          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
+            Entre em Contato
+          </h2>
+          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+            Estamos prontos para transformar seu estofado
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+          <Card className="shadow-soft hover:shadow-medium transition-shadow">
+            <CardContent className="p-6 text-center">
+              <Phone className="w-12 h-12 mx-auto mb-4 text-accent" />
+              <h3 className="font-semibold mb-2">Telefone</h3>
+              <p className="text-muted-foreground text-sm">+55 (043) 99157-4682</p>
+            </CardContent>
+          </Card>
+
+          <Card className="shadow-soft hover:shadow-medium transition-shadow">
+            <CardContent className="p-6 text-center">
+              <Mail className="w-12 h-12 mx-auto mb-4 text-accent" />
+              <h3 className="font-semibold mb-2">E-mail</h3>
+              <p className="text-muted-foreground text-sm">contato@estofados.com</p>
+            </CardContent>
+          </Card>
+
+          <Card className="shadow-soft hover:shadow-medium transition-shadow">
+            <CardContent className="p-6 text-center">
+              <MapPin className="w-12 h-12 mx-auto mb-4 text-accent" />
+              <h3 className="font-semibold mb-2">Endereço</h3>
+              <p className="text-muted-foreground text-sm">Rua Damasco 326</p>
+            </CardContent>
+          </Card>
+
+          <Card className="shadow-soft hover:shadow-medium transition-shadow">
+            <CardContent className="p-6 text-center">
+              <Clock className="w-12 h-12 mx-auto mb-4 text-accent" />
+              <h3 className="font-semibold mb-2">Horário</h3>
+              <p className="text-muted-foreground text-sm">Seg-Sex: 8h-18h</p>
+            </CardContent>
+          </Card>
+        </div>
+
+        <div className="text-center mt-12">
+          <Button 
+            size="lg" 
+            className="bg-gradient-hero text-primary-foreground"
+            onClick={() => window.open('https://wa.me/5543991574682', '_blank')}
+          >
+            Falar no WhatsApp
+          </Button>
+        </div>
+      </div>
+    </section>
+  );
+};
